@@ -1,1 +1,1 @@
-Welcome to the WeZRender wiki!
+Welcome to the streakjs-weapp  wiki!
